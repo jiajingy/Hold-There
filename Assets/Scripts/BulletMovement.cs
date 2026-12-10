@@ -16,7 +16,7 @@ public class BulletMovement : MonoBehaviour {
         rb = GetComponent<Rigidbody>();
         GameObject player = GameObject.FindGameObjectWithTag("Player");
         Vector3 PlayerRelativeDirection = (player.transform.position - rb.transform.position).normalized;
-        rb.velocity = PlayerRelativeDirection * speed;
+        rb.linearVelocity = PlayerRelativeDirection * speed;
 	}
 	
 	// Update is called once per frame

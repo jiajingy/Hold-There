@@ -27,9 +27,8 @@ public class PlayerCollision : MonoBehaviour {
     {
         if (other.tag == "Bullet")
         {
-            Instantiate(explosion, transform.position, Quaternion.identity);
-
-            //Destroy(explosion, 5f);
+            GameObject explosionInstance = Instantiate(explosion, transform.position, Quaternion.identity);
+            Destroy(explosionInstance, 2f);
 
             gameObject.SetActive(false);
             Destroy(other.gameObject);
